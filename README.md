@@ -544,23 +544,16 @@ The responses are recorded and compared based on their relevance, accuracy, comp
 **Reason:**
 
 Prompt Chaining is selected because it divides a complex engineering project into smaller and manageable stages.
-
 Each stage uses the output of the previous stage to generate the next result.
-
 It provides a structured development process, from problem identification to final documentation.
-
 This technique helps engineering students understand project development and generate organized solutions using AI tools.
 
 ### Refined / Final Prompt
 
 "Act as an experienced AI and Software Engineering Project Guide.
-
 Help me develop an AI-based Smart Traffic Management System to reduce traffic congestion in cities.
-
 Develop the project through a sequence of connected prompts.
-
 Follow these stages:
-
 1. Identify the engineering problem and project objectives.
 2. Analyze functional and non-functional requirements.
 3. Design the system architecture.
@@ -571,9 +564,7 @@ Follow these stages:
 8. Generate complete project documentation.
 
 Use the output of each stage as the input for the next stage.
-
 Provide simple explanations, practical implementation details, and suitable technologies for each stage.
-
 Make the final solution suitable for an engineering mini project."
 
 ## Step 8: Engineering Validation
@@ -591,15 +582,10 @@ The proposed system can be validated using the following methods:
 ## Conclusion
 
 Prompt Chaining was successfully applied to solve the engineering problem of an AI-based Smart Traffic Management System.
-
 The project was divided into eight stages: Problem Identification, Requirement Analysis, System Architecture, Algorithm Design, Flowchart, Python Code Generation, Testing, and Documentation.
-
 The experiment demonstrates that prompt chaining helps solve complex engineering problems through smaller and connected tasks.
-
 It improves the clarity, organization, and usefulness of AI-generated solutions. Therefore, Prompt Chaining is an effective technique for developing engineering mini projects and final-year projects.
 
 ## Output
-
 Successfully developed a structured engineering project workflow for an AI-based Smart Traffic Management System using Prompt Chaining.
-
 The prompts were generated and evaluated through multiple stages, from problem identification to final project documentation.
